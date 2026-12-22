@@ -404,6 +404,9 @@ e7934dcdf65694bfaabcb7ff1e53c2f53e23a93864a022be14ea59d2536f75e8  pool/main/r/ra
 9d5507aada5d3f8e9fcd8d7ffa41d49195a3c1b88a863a7c36c8f22b5aa50f60  pool/main/r/raye-kernel-v3-nvidia-595-open/raye-kernel-v3-nvidia-595-open_7.3.8+raye1_amd64.deb
 ef6520c2b0b487d63f8e919587a05b06f31eccf90feafecaf5e6354af923b975  pool/main/r/raye-kernel-v3-nvidia-620-open/raye-kernel-v3-nvidia-620-open_7.3.8+raye1_amd64.deb
 b5ca6ebb94cd39e748b15225a0a947b9ebd8ea8003c1acad42ffb0fcdbc1bdfa  pool/main/r/raye-kernel-v3/raye-kernel-v3_7.3.8+raye1_amd64.deb
+b7507f55b0b56dc20387e225b39a9df77b0f03ea760420e81c3b6bc28cc989ff  pool/main/r/raye-netinstall/raye-netinstall_1.0.dsc
+45021cdc1f3266e728478ee22f0554ed3ff88444a1ec7b621e602a8f9614db45  pool/main/r/raye-netinstall/raye-netinstall_1.0.tar.xz
+06a0edd1114b9ce3c79a75216ec2dee8e90b7079d02f3e2463fbd96b431db2f3  pool/main/r/raye-netinstall/raye-netinstall_1.0_all.deb
 6997354ebc4f52b5e51924d4007cfeff437f3ae814ee510b5fba98cad9224977  pool/main/r/raye-proton/raye-proton_11.14+raye1_amd64.deb
 355c78b28968ea2acd700889a4c61bdc7f19c892b208fe8a77f168779d54d57b  pool/main/r/raye-proton/raye-proton_11.14+raye2_amd64.deb
 50aaa171500a7fb6bd566f0a4e76e47299749abdec8508f0560df6d8f0613d29  pool/main/r/raye-scx/raye-scx_1.1.4-1_amd64.deb
