@@ -1,0 +1,28 @@
+name: Package files
+
+on:
+  push:
+    branches: [main]
+    paths: [FILES, sync.py, .github/workflows/sync.yml]
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: package-files
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests
+      - run: python3 sync.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

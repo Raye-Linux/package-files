@@ -18,9 +18,9 @@ GitHub does not accept `~` in a file name: such a file has a `.` there.
 
 ## Check a file
 
-The release `index` has the list of all files and its signature:
+`SHA256SUMS` lists all files and is signed. In the folder of your download:
 
-    base=https://github.com/Raye-Linux/package-files/releases/download/index
+    base=https://github.com/Raye-Linux/package-files/raw/main
     curl -LO $base/SHA256SUMS -LO $base/SHA256SUMS.asc -LO $base/raye-archive.asc
     gpg --import raye-archive.asc
     gpg --verify SHA256SUMS.asc SHA256SUMS
@@ -28,14 +28,25 @@ The release `index` has the list of all files and its signature:
 
 The key is `E005 1553 6D13 82C4 ABB3 1485 A5B0 9A59 F05E 0DA0`.
 
+## How it is filled
+
+Raye's publishing tools write and sign the list `FILES` after each
+publication (`tools/publish-package-files` in
+[iso](https://github.com/Raye-Linux/iso)). `sync.py` then runs here, on
+GitHub: it checks the signature, fetches each new file from
+dl.rayelinux.com, checks it, and adds it to its release. It ends with an
+error when a file is missing, and checks again every day.
+
 ## Source code
 
-There is no code here. The [organisation page](https://github.com/Raye-Linux)
+No Raye Linux program is made here. The [organisation page](https://github.com/Raye-Linux)
 says which repository each package is made from. Sources that are too big for
 a repository are on https://dl.rayelinux.com/source/, for example
 [Raye Proton](https://dl.rayelinux.com/source/raye-proton/11.14%2Braye2/README.txt).
 
-Each package has its own license, in `/usr/share/doc/<package>/copyright`.
+## License
+
+`sync.py` is GPL-3.0-or-later (`LICENSE`). Each package has its own license, in `/usr/share/doc/<package>/copyright`.
 The texts for packages that do not have that file yet are in
 https://dl.rayelinux.com/source/licences/README.txt.
 
