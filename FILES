@@ -695,6 +695,7 @@ d0768ae6ff6e7ebe94295a74ecfc80d6529e323c03266f610fc7163c1b413cb8  pool/main/r/ra
 2f4b85c8f75761147a284aad5e1fadb913311953cbbc3a2c5a527a52b998a503  pool/main/r/raye-theme/grub-theme-raye_1.1.0~dev5_all.deb
 33298f037baf04e70cd912ad66dd56e399ae02813fe474712317476894a887f3  pool/main/r/raye-theme/grub-theme-raye_1.1.0~dev6_all.deb
 a252e716441e744213bfcc659acb23affe5a16bbdd93106ada94b8d6b72d2b36  pool/main/r/raye-theme/grub-theme-raye_1.1.0~dev7_all.deb
+00bb3f1f15e7a522752ef6fe1c2349479a1a34942489417107cb05398a83e213  pool/main/r/raye-theme/grub-theme-raye_1.1.0~dev8.1_all.deb
 99c0ac8aa82ed3e8618484ccd44e6ec39929e4f98687eb2cbd4026da49bef140  pool/main/r/raye-theme/grub-theme-raye_1.1.0~dev8_all.deb
 e7b3a2d8a7e563702978304670c4f6774ef96e998543521576a3115afecf932e  pool/main/r/raye-theme/plymouth-theme-raye_1.0.11_all.deb
 fb64a55dc300dc18bce1007b4d9c6690b081bb9a5dc8837aff95727df7d8ca03  pool/main/r/raye-theme/plymouth-theme-raye_1.0.12_all.deb
@@ -717,6 +718,7 @@ ced249afdd54a510026d8b10d191d4f776659032e27a0e0af23cc431a4e8275a  pool/main/r/ra
 533c3322c4073d1cd59d44b0a49369b21c7d6ce5ca870db24814789dfd8bee21  pool/main/r/raye-theme/plymouth-theme-raye_1.1.0~dev5_all.deb
 d9ee54f3cd0c824a72e43ab7b33709d4f4b6187e4e5d03bbdb425a59604fdc32  pool/main/r/raye-theme/plymouth-theme-raye_1.1.0~dev6_all.deb
 c7e06444b00b5ed4095bfe679ef7f2c50ef3cd59c163e5e36525772784059cd6  pool/main/r/raye-theme/plymouth-theme-raye_1.1.0~dev7_all.deb
+82c9fcbcc7fe85e87eece5c5f7c130e827156947095a0ad6e724371b00f73b17  pool/main/r/raye-theme/plymouth-theme-raye_1.1.0~dev8.1_all.deb
 ee238f6822a76afa90f77dccd512575a0c2c8233e9e449ba85b6755c61df1b80  pool/main/r/raye-theme/plymouth-theme-raye_1.1.0~dev8_all.deb
 ee75bb0cdcc0260a04b5336cede71f8ba1b612aec4a4367468bfe0ad8e570d39  pool/main/r/raye-theme/raye-cursor-theme_1.0.11_all.deb
 e4627029c81f9b438ee249cb68ea2354a0cfd0d3d2b1cdacc7c037e47feceb07  pool/main/r/raye-theme/raye-cursor-theme_1.0.12_all.deb
@@ -739,6 +741,7 @@ d76e76514291c5e28a0eb63fe7dafd822e9bdf205f88a8dea855366761795155  pool/main/r/ra
 f7002131e0f2583af952981e90944bbf700268bed7c79de6fa242c8ba3896019  pool/main/r/raye-theme/raye-cursor-theme_1.1.0~dev5_all.deb
 8edfa73cd20fc815f53bb2297995cc9eb978b96a3cb141f602e317dcbe631344  pool/main/r/raye-theme/raye-cursor-theme_1.1.0~dev6_all.deb
 487061f7477695d6c5b276d77a89e645856ba5f36adf28bf03e61918be096114  pool/main/r/raye-theme/raye-cursor-theme_1.1.0~dev7_all.deb
+b09da108f8ef0ec0501b2acd8338fe3a09c952a89dbe2d80012ca753e68f2cf6  pool/main/r/raye-theme/raye-cursor-theme_1.1.0~dev8.1_all.deb
 d7fdeb7717269fda5386c96c226c1f2106f02d631a2d69fd90c907a3c71f9fd6  pool/main/r/raye-theme/raye-cursor-theme_1.1.0~dev8_all.deb
 c917a6ff171fc9ff60552816bb22c97b9b505a389d18d4707f3211d03e721c24  pool/main/r/raye-theme/raye-hyprland_1.0.11_amd64.deb
 b5187c1274258c33d908142182110b0afe1985efa4a5fda827991f2d05778428  pool/main/r/raye-theme/raye-hyprland_1.0.12_amd64.deb
@@ -761,6 +764,7 @@ b4e0f8f0c742cae4bab8fde5541805ab220d391e76c55301fe1d05f491c3db3c  pool/main/r/ra
 b461000dcc6e59f07fdc2aa947bd21fe09c80fd006fee96a34eba741857064b7  pool/main/r/raye-theme/raye-hyprland_1.1.0~dev5_amd64.deb
 892dc1841d4246a27d47da4cb1d5873520e94dbf15444050479be8623d88963e  pool/main/r/raye-theme/raye-hyprland_1.1.0~dev6_amd64.deb
 591e28b3cd98ed8601f1046ff82536f931ee52a941932c0e3be1ed02a400f7da  pool/main/r/raye-theme/raye-hyprland_1.1.0~dev7_amd64.deb
+aef0ea8fbf9aacc61d73da0a63a0acb4c4e93cb29965c17d80c2edcf99a37e7f  pool/main/r/raye-theme/raye-hyprland_1.1.0~dev8.1_amd64.deb
 f1d3c764f7fa27f21aa21941781fef900e443dcde6e4569e43d74fedbc3e122e  pool/main/r/raye-theme/raye-hyprland_1.1.0~dev8_amd64.deb
 1101a0337d57644fa1ae4a34e9541045c75317dfe11e8a9a12e89fc82a497258  pool/main/r/raye-theme/raye-icon-theme_1.0.11_all.deb
 7e721d48d07a8188ec85202c9d717ffb0470d81c09720318405044c3ca810399  pool/main/r/raye-theme/raye-icon-theme_1.0.12_all.deb
@@ -783,6 +787,7 @@ dcc3c1705956e67b30ce3c4fe684d8baa064d088de9586b7a68d5961835c2212  pool/main/r/ra
 1dc1ea3452e129191a24ce0f530184fefe083aedefa7c2450459d47ab8f8a3b9  pool/main/r/raye-theme/raye-icon-theme_1.1.0~dev5_all.deb
 53eda31316495893a7476514db6e9d9b4b62b7cd82d4710a35bb3cb2f97333b6  pool/main/r/raye-theme/raye-icon-theme_1.1.0~dev6_all.deb
 70b81aef2dab481bfbafe40ed4b3dc86354d4efa1125bac369e2336343373246  pool/main/r/raye-theme/raye-icon-theme_1.1.0~dev7_all.deb
+842c66b7c9a4342c052dbf021acfb803bbd8ee3bbdaaf3016bdf7ea379efda0c  pool/main/r/raye-theme/raye-icon-theme_1.1.0~dev8.1_all.deb
 dff5b3d2cf2063fab13b2e0697ede45d87bd41da836179bce72c0da5f1ee3465  pool/main/r/raye-theme/raye-icon-theme_1.1.0~dev8_all.deb
 b652734e6f5ea19fb2671d7177400482c86c61ff7d2391328a26c17c9f440f13  pool/main/r/raye-theme/raye-plasma-standard_1.0.14_all.deb
 70c65c05b87b43b9a51b5959668f619f278e69c60ac38bbc4a5e41c1beaaf884  pool/main/r/raye-theme/raye-plasma-standard_1.0.15_all.deb
@@ -803,6 +808,7 @@ a3430cc9a6d2ee32597294d8a6011cf03d9c9da2ba700794e49ae0689bb3c91d  pool/main/r/ra
 f3149e2ef8b600893626f17865bc5779affa12b0eb3d79dd1c6e798c6ebb514f  pool/main/r/raye-theme/raye-plasma-standard_1.1.0~dev5_all.deb
 2617374f5e02ff1fe6016b645a2dead122fe3ba0182830c6442efcdfd4639af9  pool/main/r/raye-theme/raye-plasma-standard_1.1.0~dev6_all.deb
 2c62ef72e590fa58edb32c5d025fe418ee49f22371a1abeaf167632583c90a75  pool/main/r/raye-theme/raye-plasma-standard_1.1.0~dev7_all.deb
+1183a5a99dcac603db0a13497ae78de0f0c9259da13b47b86d9ef88a952c3a93  pool/main/r/raye-theme/raye-plasma-standard_1.1.0~dev8.1_all.deb
 7b2a7c8eeec5d8870f1dff47f5eceaad8dd5b69cd69d7710e5bf78720b58cceb  pool/main/r/raye-theme/raye-plasma-standard_1.1.0~dev8_all.deb
 4d8fed701dcd6c79cef5490ea3f87d20220600f4f14886d70727a22387565e2a  pool/main/r/raye-theme/raye-polkit-agent_1.0.11_amd64.deb
 47011020e972a65940c130e2b7a238db1038d1fb7a997c618306bcbcd1647341  pool/main/r/raye-theme/raye-polkit-agent_1.0.12_amd64.deb
@@ -825,6 +831,7 @@ a5b0da50f877e2aa5d4cd61b170b42d49bdf7a0b4a3afc795756e2f9151498ef  pool/main/r/ra
 aef9dce6b7cc9f6e86237d433dde2e7099d10f6427ae6db0a6c3392a5d050815  pool/main/r/raye-theme/raye-polkit-agent_1.1.0~dev5_amd64.deb
 576d0b03e975c2a7153de31149252f74bfc70215e9d2361350dde35115cc3582  pool/main/r/raye-theme/raye-polkit-agent_1.1.0~dev6_amd64.deb
 2f9505488e6b893efe786a999e7364f2f143b543c30ccbb89b3c3e165e89c5c2  pool/main/r/raye-theme/raye-polkit-agent_1.1.0~dev7_amd64.deb
+fd7118e9a7bdb54960e3e2ff53256e0b2ef70e72d6a17469a4ff598451144d69  pool/main/r/raye-theme/raye-polkit-agent_1.1.0~dev8.1_amd64.deb
 85c95769577efd4f0840df9ae4d6e9748c8337afadbbe5e36174b03d84f8c7c1  pool/main/r/raye-theme/raye-polkit-agent_1.1.0~dev8_amd64.deb
 86ecca9019559ac37de49d4e22406cc3da5eec6ff986f8e89dd7d32072414bf9  pool/main/r/raye-theme/raye-shell_1.0.11_amd64.deb
 f9870c7335d942fb1721193ba406fcab813f051dcfce23d6f9c64dae64d55f60  pool/main/r/raye-theme/raye-shell_1.0.12_amd64.deb
@@ -847,6 +854,7 @@ af4ae047cba9249bc0658dcfccdc72017b776a243c5528befaa2d80373c57187  pool/main/r/ra
 469e7f30ec033f0722f5febf746e9c40b34835eab2cdb97c36c70a1bad776405  pool/main/r/raye-theme/raye-shell_1.1.0~dev5_amd64.deb
 78ac1bfa314a0136166745145e84773b314357e2cc86be500fcc5242a23e7905  pool/main/r/raye-theme/raye-shell_1.1.0~dev6_amd64.deb
 f99de02d5c37db76c1a4173ba6210a36cd52ec333de626e1858697b86644c845  pool/main/r/raye-theme/raye-shell_1.1.0~dev7_amd64.deb
+38a8e0e618988e288865dab7696c9404a43e8825fde67ec373d74b9c4305c7ae  pool/main/r/raye-theme/raye-shell_1.1.0~dev8.1_amd64.deb
 1590adb6a9e077f00befa0bd5c124fc1a045fb6a3fd73e8ff79ba32238028e95  pool/main/r/raye-theme/raye-shell_1.1.0~dev8_amd64.deb
 c6c35adbe38a37265101ddac89f8a782591a5f6c9abe88c2f63e2b5a0f4846b1  pool/main/r/raye-theme/raye-sound-theme_1.0.11_all.deb
 e46c3be53069e781137895697b45de9ffe65474c2fddc1090a709e9068a80316  pool/main/r/raye-theme/raye-sound-theme_1.0.12_all.deb
@@ -869,6 +877,7 @@ ff4fc288474783e677ac2a5badc21b6a07380a79f6deaebf8785a04998d29c3a  pool/main/r/ra
 2b203e53c7fd12809ddf9d8e75bb81c25b39c199f6ec8eb5652e8247faf33086  pool/main/r/raye-theme/raye-sound-theme_1.1.0~dev5_all.deb
 4efb8868453cb2a43fa0ebdb5eadf6ce5f173143de8fa8ed8ab1fe2df56c8d6c  pool/main/r/raye-theme/raye-sound-theme_1.1.0~dev6_all.deb
 121afd3ef3e76b24fc9a52563c89dcd948440545dc6ff667f6516dd94f90a68d  pool/main/r/raye-theme/raye-sound-theme_1.1.0~dev7_all.deb
+18c5638023218fa36ead798a77329aacf45b826d9388f2d88a08ec0f05df943e  pool/main/r/raye-theme/raye-sound-theme_1.1.0~dev8.1_all.deb
 481c92f84c33f4680cf3058cbd38afbeb2d759f60f8f1f8f2c5b63fc5dd368a2  pool/main/r/raye-theme/raye-sound-theme_1.1.0~dev8_all.deb
 8d96571b5b6ca11c352cb8af934e6970b26026e9a36c681b9d0891ac6b154a9a  pool/main/r/raye-theme/raye-style_1.0.11_amd64.deb
 08065d3691fc031fb052904d23d7d9909811f98059f1b11cb1875f7172365615  pool/main/r/raye-theme/raye-style_1.0.12_amd64.deb
@@ -891,6 +900,7 @@ c304878219ebac67969284b2c132ff185d8e6eae32fbcf58cc551a8202760a0a  pool/main/r/ra
 fa68901da1075be9f07c6ffbe9f19ad3ad69f8288307315362b77ed417dbdebb  pool/main/r/raye-theme/raye-style_1.1.0~dev5_amd64.deb
 4f7e2bb650c82b95b7c893a5162b5899af0c28816e296a46e0166f06b6a3805d  pool/main/r/raye-theme/raye-style_1.1.0~dev6_amd64.deb
 56482e0eb6a4f6ed46af6c2bd15787347b3133056a847757ff36aee8f3dbb364  pool/main/r/raye-theme/raye-style_1.1.0~dev7_amd64.deb
+e796441dba18a81b4f69dbf24db3e73b39dbe0389e6e317cefd4dc5872390fbe  pool/main/r/raye-theme/raye-style_1.1.0~dev8.1_amd64.deb
 4dd797ce23fe85c38d9eae0d2c1babee79419e035819ec3cc8436c5a1ed1bf16  pool/main/r/raye-theme/raye-style_1.1.0~dev8_amd64.deb
 4092183e0d521d0d5dd785360c7095254f2309d0b68e77dc1ce6dbfc248c22b7  pool/main/r/raye-theme/raye-theme_1.0.11_all.deb
 c8309c6a36741c564e57c3f7a731aa74c40c3414cde595a450ffd740b92151f0  pool/main/r/raye-theme/raye-theme_1.0.12_all.deb
@@ -939,6 +949,9 @@ fb390ce65701797ddd72f2bd306b7984d06e0d50bbbd1c8f3e4c1228abba838d  pool/main/r/ra
 6400c340144232aeb0d6a45369c6d8401031f97b77a77055f91ce71f6375b42e  pool/main/r/raye-theme/raye-theme_1.1.0~dev7.dsc
 abc604f02608ba4b520625f2100c300d88d96715c66944b24d41040176fdf179  pool/main/r/raye-theme/raye-theme_1.1.0~dev7.tar.xz
 fe256ad3ead1e1c66587e818e9fce915f689583d7944049c969d1196d2512a32  pool/main/r/raye-theme/raye-theme_1.1.0~dev7_all.deb
+f33cb95c55ade8d9d0a430ffe9affeedc83ff90501ee08a658cc79458d9ab84b  pool/main/r/raye-theme/raye-theme_1.1.0~dev8.1.dsc
+f8c33b6f2e490a3b9d76063021ce836110e9033db1b8b1714668517a61639ece  pool/main/r/raye-theme/raye-theme_1.1.0~dev8.1.tar.xz
+e6dfd3aca04c9e3eceb76d808b1929fcfad36fe387b28ccf089a5984c9418475  pool/main/r/raye-theme/raye-theme_1.1.0~dev8.1_all.deb
 854c3921b900a8cb8977b66373bdec02987152843482941cd2486eae83f7757e  pool/main/r/raye-theme/raye-theme_1.1.0~dev8.dsc
 ef1bd849191404221fa0257fdefc291e4a6822ff293df828c1177b1761102b72  pool/main/r/raye-theme/raye-theme_1.1.0~dev8.tar.xz
 57c2250999c5f636b8d9ccb8c7d50be828c3e6667e057af4da541b3ed1b40033  pool/main/r/raye-theme/raye-theme_1.1.0~dev8_all.deb
@@ -963,6 +976,7 @@ a76770e193f6d7c4a2065711c9a34fbdba3398d14c3a6a88856215bb7cf1e20e  pool/main/r/ra
 794e2310300b861cfabdb49b0097d123af240d405486d2d372d7d99e6641e2ce  pool/main/r/raye-theme/sddm-theme-raye_1.1.0~dev5_all.deb
 690da860ae1e5c071481a3ba0783d676af18b1bfeb033f5369bd93f10fb3ce11  pool/main/r/raye-theme/sddm-theme-raye_1.1.0~dev6_all.deb
 3d6afbb07897d1c0b668edeaeda8382c3937e640de8dd47c2d2022fe2e1a9cda  pool/main/r/raye-theme/sddm-theme-raye_1.1.0~dev7_all.deb
+1402a82c5c6a1e6fa2d254f40f44b2df0286deac00e3359362bc62f244456513  pool/main/r/raye-theme/sddm-theme-raye_1.1.0~dev8.1_all.deb
 407170eb681521b8e5f3b5d21ba4ae4d50bd58a8b316f6ca9fa938d5b3c51302  pool/main/r/raye-theme/sddm-theme-raye_1.1.0~dev8_all.deb
 ffe072b8e62517dc9d0f74fe350e2e59d596e5c7fb39fd6bcc720576dbc2fad4  pool/main/r/raye-update/raye-update_3.0.0~alpha4.dsc
 ac313085658be99611345fb8155d25c7ac957073000a937ed78cfc04a5dc2520  pool/main/r/raye-update/raye-update_3.0.0~alpha4.tar.xz
