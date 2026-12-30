@@ -28,6 +28,9 @@ c654a667f9b1ea4473b86d04d0ced488c321a86439752e7b2b9970d37465cbcc  pool/main/c/ca
 3899b896a633bb9f76bb170ac2c89f7e64a4b466b5f8a09eed5692db0f3a091e  pool/main/c/calamares-settings-raye/calamares-settings-raye_4.0.1.dsc
 6a48635e5ff3225f240d81cae60fd8b2342497340ef7a6ec58eb4f7ff0f6d517  pool/main/c/calamares-settings-raye/calamares-settings-raye_4.0.1.tar.xz
 0bb1e8ac7dd8246ab3e876883db0730a012de834818119d0ba3e7b8654edbc21  pool/main/c/calamares-settings-raye/calamares-settings-raye_4.0.1_amd64.deb
+e2248760c4eb11482c452101b1838edca005bafac7223934be9dbfd5a3e98c96  pool/main/c/calamares-settings-raye/calamares-settings-raye_4.0.2~dev1.dsc
+1bffac9328473a2f092ccb7fc599b10809c2dc95e2c1a8568949762c9f510bb7  pool/main/c/calamares-settings-raye/calamares-settings-raye_4.0.2~dev1.tar.xz
+226659dbbe6fcf5890bb98a302220c5c3b1090f5c601714e313069833495ff77  pool/main/c/calamares-settings-raye/calamares-settings-raye_4.0.2~dev1_amd64.deb
 49b45eb9470530b802f0ceffab1b08a7ec317b9f6f193560921166d366534966  pool/main/c/calamares-settings-raye/qml6-module-org-raye-setup_3.0.2_amd64.deb
 d6f43ca2aa67dd5e7c90ea498e85788d96be2ad1a30631e2db1ad94c4439404d  pool/main/c/calamares-settings-raye/qml6-module-org-raye-setup_3.0.3_amd64.deb
 d5a2d386a14aab9ff36dde2bbce9e7998714e8e87b109a0db0ba63226c79b0a4  pool/main/c/calamares-settings-raye/qml6-module-org-raye-setup_4.0.0_amd64.deb
@@ -38,6 +41,7 @@ d5a2d386a14aab9ff36dde2bbce9e7998714e8e87b109a0db0ba63226c79b0a4  pool/main/c/ca
 847d5ff01b18181d9e250a27d0c20caea7f90fd94e0a6498a8436f317a27f509  pool/main/c/calamares-settings-raye/qml6-module-org-raye-setup_4.0.0~dev6_amd64.deb
 3afeaf44f349197ea39bdc03a2ab95de3e1271582a1aa4e30ebdda40928f856c  pool/main/c/calamares-settings-raye/qml6-module-org-raye-setup_4.0.0~dev7_amd64.deb
 5451cc395e4b736fb10880e25d422e5598431e922d58ef8ae06932b46477ba9a  pool/main/c/calamares-settings-raye/qml6-module-org-raye-setup_4.0.1_amd64.deb
+f1cbcfb74525c72148e1ff7913f803ecf21faccf650610ccceaa3ec87dcb8750  pool/main/c/calamares-settings-raye/qml6-module-org-raye-setup_4.0.2~dev1_amd64.deb
 dad921c0b1d3de66d1b558ca98b5cfd8acb030b811ca0be12c180f07ba9b20ee  pool/main/c/calamares-settings-raye/raye-first-run_3.0.2_amd64.deb
 e533a2aa441956992053e3c13c9b3c0fee30914149d2444be826218720b6bce8  pool/main/c/calamares-settings-raye/raye-first-run_3.0.3_amd64.deb
 e8696698d43887e189eb3b73022fb11ba2b798e15b76989cd53c68736af8e4de  pool/main/c/calamares-settings-raye/raye-first-run_4.0.0_amd64.deb
@@ -48,6 +52,7 @@ e8696698d43887e189eb3b73022fb11ba2b798e15b76989cd53c68736af8e4de  pool/main/c/ca
 f43ba87c408a87be33f8bfadba04ed9baf394c57d4a6c359853a914302cc4286  pool/main/c/calamares-settings-raye/raye-first-run_4.0.0~dev6_amd64.deb
 6974deb8b4a2d9a4f622da39e58c7d55fc19f0173960c1f5345c5bccb62dffc6  pool/main/c/calamares-settings-raye/raye-first-run_4.0.0~dev7_amd64.deb
 bf50bda70cfcb36e8522bdaf1c452ac929972a8834bed04396a2225dd1d0061f  pool/main/c/calamares-settings-raye/raye-first-run_4.0.1_amd64.deb
+f058c157bec80fe737a572ba83286938a847d83e8b4748b34aa0cba69a4a8c65  pool/main/c/calamares-settings-raye/raye-first-run_4.0.2~dev1_amd64.deb
 e369e8e83b4b39884f4431962ddf874a576a0c0531a9aedc60d6f87476ceaf5c  pool/main/d/dolphin/raye-kde-dolphin_25.12.3-0ubuntu1+raye7_amd64.deb
 ff312efc4034ee3e2ae63f406fb801b5973a6d4dd54a2ce0b8b46d46f54503ee  pool/main/k/kde-spectacle/kde-spectacle_6.6.6-0ubuntu0.1+raye1.debian.tar.xz
 1909ae551c15ae877d2496121f7095c98729a0e282f050ecd9eb9de8d955dccd  pool/main/k/kde-spectacle/kde-spectacle_6.6.6-0ubuntu0.1+raye1.dsc

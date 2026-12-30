@@ -28,6 +28,9 @@ a5e58c1e02b9eb2fc3b93f3f4c78a18e06ff42a8d4d91ff92622f334d9732aab  calamares-sett
 3899b896a633bb9f76bb170ac2c89f7e64a4b466b5f8a09eed5692db0f3a091e  calamares-settings-raye_4.0.1.dsc
 6a48635e5ff3225f240d81cae60fd8b2342497340ef7a6ec58eb4f7ff0f6d517  calamares-settings-raye_4.0.1.tar.xz
 0bb1e8ac7dd8246ab3e876883db0730a012de834818119d0ba3e7b8654edbc21  calamares-settings-raye_4.0.1_amd64.deb
+e2248760c4eb11482c452101b1838edca005bafac7223934be9dbfd5a3e98c96  calamares-settings-raye_4.0.2.dev1.dsc
+1bffac9328473a2f092ccb7fc599b10809c2dc95e2c1a8568949762c9f510bb7  calamares-settings-raye_4.0.2.dev1.tar.xz
+226659dbbe6fcf5890bb98a302220c5c3b1090f5c601714e313069833495ff77  calamares-settings-raye_4.0.2.dev1_amd64.deb
 b808f4772b76c04441660d0aab8dba572cb9f48a69331672c5af443216e3cf38  grub-theme-raye_1.0.11_all.deb
 86b3aec9da88d252eab5b28fa4c644d60f15c69f44dcc7107594f0bd6898b204  grub-theme-raye_1.0.12_all.deb
 7e389291589978fafb405b0997b432586751623da967a7c8be9975e276cdbad5  grub-theme-raye_1.0.14_all.deb
@@ -325,6 +328,7 @@ d6f43ca2aa67dd5e7c90ea498e85788d96be2ad1a30631e2db1ad94c4439404d  qml6-module-or
 3afeaf44f349197ea39bdc03a2ab95de3e1271582a1aa4e30ebdda40928f856c  qml6-module-org-raye-setup_4.0.0.dev7_amd64.deb
 d5a2d386a14aab9ff36dde2bbce9e7998714e8e87b109a0db0ba63226c79b0a4  qml6-module-org-raye-setup_4.0.0_amd64.deb
 5451cc395e4b736fb10880e25d422e5598431e922d58ef8ae06932b46477ba9a  qml6-module-org-raye-setup_4.0.1_amd64.deb
+f1cbcfb74525c72148e1ff7913f803ecf21faccf650610ccceaa3ec87dcb8750  qml6-module-org-raye-setup_4.0.2.dev1_amd64.deb
 d243011f0bebbadc4b65150ad6dda9f52d41a1f1c8917a335a1f1e54fd689ffb  raye-account_1.0.2_amd64.deb
 49c95fcca90dda0b7ba1c43f8120969dc68001670f1948390dddc9ebad86c029  raye-account_1.0.3_amd64.deb
 11b212b389d216845c7a5b860100ba62b4a3b7d5da4449cac051ca4b55aaf7bf  raye-account_1.1.0.dev1.dsc
@@ -674,6 +678,7 @@ f43ba87c408a87be33f8bfadba04ed9baf394c57d4a6c359853a914302cc4286  raye-first-run
 6974deb8b4a2d9a4f622da39e58c7d55fc19f0173960c1f5345c5bccb62dffc6  raye-first-run_4.0.0.dev7_amd64.deb
 e8696698d43887e189eb3b73022fb11ba2b798e15b76989cd53c68736af8e4de  raye-first-run_4.0.0_amd64.deb
 bf50bda70cfcb36e8522bdaf1c452ac929972a8834bed04396a2225dd1d0061f  raye-first-run_4.0.1_amd64.deb
+f058c157bec80fe737a572ba83286938a847d83e8b4748b34aa0cba69a4a8c65  raye-first-run_4.0.2.dev1_amd64.deb
 73ae38b869dcd3d320b5870821074c618f4013f36334e4d649e886256e73c22b  raye-gaming_1.0.14_all.deb
 83dc61b26086f61de29c018dd742872aa6a6934c33f7c1cd7178f03361e4b897  raye-gaming_1.0.15_all.deb
 05a6e5fd2e8bf5081c68c51f4161d291dc3fa92e80dae166ee058d4b2f40aded  raye-gaming_1.0.17_all.deb
