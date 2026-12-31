@@ -981,6 +981,9 @@ b7507f55b0b56dc20387e225b39a9df77b0f03ea760420e81c3b6bc28cc989ff  pool/main/r/ra
 bfc19a44c19d695298d8e36177d1a4e253fa51b05bfe11e217995c65a0b625cc  pool/main/r/raye-new-year/raye-new-year_1.0.2.dsc
 3a702983176a1bb06dbbe3a4b56f0b5e8316da48a365312fdf47ebb92c39c2e6  pool/main/r/raye-new-year/raye-new-year_1.0.2.tar.xz
 f32436e0ec5966fe63cd7eded89c9fb8260c889e043f5b621b2667d8636a0eb6  pool/main/r/raye-new-year/raye-new-year_1.0.2_amd64.deb
+d14709fedbfd8310fcd9b6f49ced17f1abaae343c64e78d869cdfed14447c6a3  pool/main/r/raye-new-year/raye-new-year_1.0.4.dsc
+d964dbab609606ef0c175b953bee9e2f2a58d4e44a1ba5f8afae2d255245672c  pool/main/r/raye-new-year/raye-new-year_1.0.4.tar.xz
+a0493349b05877a53df2272477cb1eb5c636ea7d21695a3483cfc6429ee37ec1  pool/main/r/raye-new-year/raye-new-year_1.0.4_amd64.deb
 6997354ebc4f52b5e51924d4007cfeff437f3ae814ee510b5fba98cad9224977  pool/main/r/raye-proton/raye-proton_11.14+raye1_amd64.deb
 355c78b28968ea2acd700889a4c61bdc7f19c892b208fe8a77f168779d54d57b  pool/main/r/raye-proton/raye-proton_11.14+raye2_amd64.deb
 50aaa171500a7fb6bd566f0a4e76e47299749abdec8508f0560df6d8f0613d29  pool/main/r/raye-scx/raye-scx_1.1.4-1_amd64.deb
@@ -1791,6 +1794,9 @@ d7c4bc94c8e1b46e40e37ac1b7c89cd48a0550365c49d592a7f19ee32646b45f  pool/main/r/ra
 1d1be93cb4ede19b843214feee46148bb778c8ab9b9c45f986e7f8f401537b56  pool/main/r/raye-update/raye-update_3.1.1.2.dsc
 cf5b39ce6a22bb5057ac4c882b99af85fe56a1f2595a1bbbece91e5c5158c35b  pool/main/r/raye-update/raye-update_3.1.1.2.tar.xz
 2bcb8506dac99aba8557f08677ee8d23b03bdbb65f07b75d3da188ebe39c472b  pool/main/r/raye-update/raye-update_3.1.1.2_amd64.deb
+a0c1ee5a5c59d14a421824248ee87f22c78cdb599ca7e41d350828ba8a1c6665  pool/main/r/raye-update/raye-update_3.1.1.4.dsc
+2f5cecd3507560f7f6a4e1cf7af77f276db590601a7f2e0b26124796584c5be3  pool/main/r/raye-update/raye-update_3.1.1.4.tar.xz
+e7de67ca4b5e63717c7d3a2fc872743083efde4a9e0d4c8aa168ef9a659e98db  pool/main/r/raye-update/raye-update_3.1.1.4_amd64.deb
 c7bbe2bb4a5c7465b82b96f1bacaf08678d10040dad1b38291bffb3701ea0261  pool/main/r/raye-update/raye-update_3.1.1.dsc
 e60a916e996b119e0baa6ea7f5cb2d140ad3fae66164b65a7a851543c8e3330e  pool/main/r/raye-update/raye-update_3.1.1.tar.xz
 629eed817152fd7fbd18c02a6821277724f1c9c281702f8e8bfad17c9680083e  pool/main/r/raye-update/raye-update_3.1.1_amd64.deb
