@@ -37,6 +37,9 @@ d51ecc7451a756bca42de27acd6a584e0642effd306bf8a062c4e8f5db21c980  calamares-sett
 d03a33ae5eba1d15cb878b1cdf4b32e4d8f86368baee5acc6942e63226984029  calamares-settings-raye_4.0.3.dsc
 f7f07d67162bb1d2e35ae5a715aa7d3eeb114beea78c0edba09231ec9b295be7  calamares-settings-raye_4.0.3.tar.xz
 379f7282fac61429eba574a7ca50340812643e6b9ff23dc53b347e24e65b5aed  calamares-settings-raye_4.0.3_amd64.deb
+974094d80e3b2b35e0c02dd3a6085c24479b1e65ed0c3fb9e0802c381cea119f  calamares-settings-raye_4.0.5.dsc
+bbe1236f4c4d7b3b816b83fbed2f7687ce4f4b5deadeea4191735900b4585510  calamares-settings-raye_4.0.5.tar.xz
+988392c0c4006fa79c786f2cabb229c43ca08ad5a9fc4c5fb2c0e40d18687879  calamares-settings-raye_4.0.5_amd64.deb
 b808f4772b76c04441660d0aab8dba572cb9f48a69331672c5af443216e3cf38  grub-theme-raye_1.0.11_all.deb
 86b3aec9da88d252eab5b28fa4c644d60f15c69f44dcc7107594f0bd6898b204  grub-theme-raye_1.0.12_all.deb
 7e389291589978fafb405b0997b432586751623da967a7c8be9975e276cdbad5  grub-theme-raye_1.0.14_all.deb
@@ -80,6 +83,7 @@ b55ab4626cd7ee5c83fd36bfe5e7b6c4bdb899595e8ad4d30a54852e51836f8f  grub-theme-ray
 8b8dcc588ad4d13e4e239eefe5d604f9da03dc5be129b1b25fba05d6383f77e6  grub-theme-raye_1.1.1.dev5_all.deb
 2309d73e76f0e8d4d70ff85e76b85650a5b5b6939dc71e87d1104cfbe2cf2f11  grub-theme-raye_1.1.1_all.deb
 6df7f8b7e1fe1e95a03ba934eae6b492ec341e4a3f0c57e14f2958176751a3ab  grub-theme-raye_1.1.3_all.deb
+1d0ae1e846243caa60944105881fba32d95c5e0d0f685f6c7bbd299f609f32f5  grub-theme-raye_1.1.4_all.deb
 ff312efc4034ee3e2ae63f406fb801b5973a6d4dd54a2ce0b8b46d46f54503ee  kde-spectacle_6.6.6-0ubuntu0.1+raye1.debian.tar.xz
 1909ae551c15ae877d2496121f7095c98729a0e282f050ecd9eb9de8d955dccd  kde-spectacle_6.6.6-0ubuntu0.1+raye1.dsc
 4281ef40cd20deccb95819435004b54758ae3ee2384958e8d6a7c989afaf224f  kde-spectacle_6.6.6-0ubuntu0.1+raye1_amd64.deb
@@ -197,11 +201,13 @@ bc869c4d5fc15078e191046422c604807495466dcfd7f82f4d9e60d65290db16  linux-modules-
 ab7b766b637667cd5d5542d2ac23c962fbad6b9e2d966a6468de2949c99661a3  linux-modules-nvidia-580-open-7.0.14-44r5-raye_580.196.11-0ubuntu0.26.04.1+raye1_amd64.deb
 330b6cb244118443774db82c493563a56a50d7aaf704149bd80dff63b3bfbadd  linux-modules-nvidia-580-open-7.3.8-r1-raye_580.196.07-0ubuntu0.26.04.1+raye1_amd64.deb
 ca460edc86e75ad653d350fc0da28aee617cf8c57648b69cfab9721aceeb1c2e  linux-modules-nvidia-580-open-7.3.8-r1-raye_580.196.11-0ubuntu0.26.04.1+raye1_amd64.deb
+85637c659211fa1c4e48e59cd75e13c1d9f75907825a862b8a03c43e1777f404  linux-modules-nvidia-580-open-7.3.8-r1-raye_580.196.11-0ubuntu0.26.04.1+raye2_amd64.deb
 e74f5bc9312940231cc5e7e47e337925fd812ba59aa8c88e7d75a6becce50fae  linux-modules-nvidia-580-open-7.3.8-r1v3-raye_580.196.07-0ubuntu0.26.04.1+raye1_amd64.deb
 f035c90acc7f972715c90604e0da0173b0573507d758c5c32eb4ff01d6365ce6  linux-modules-nvidia-580-open-7.3.8-r1v3-raye_580.196.11-0ubuntu0.26.04.1+raye1_amd64.deb
 baa93b4f864bc9918ddd81d31b221ce78c6a2598080dea3a7db3d002713b10b8  linux-modules-nvidia-580-open-raye_7.0.0-44.44+raye5+nv580.196.07_amd64.deb
 164fcfc2e72438597cfc02d182620d9b2587b34fd251f3b1103dfb1121b0276a  linux-modules-nvidia-580-open-raye_7.0.0-44.44+raye5+nv580.196.11_amd64.deb
 3cd02265b34ec7b671875a7f3fb4fa0a94ada7d6f04ec02e97ee91d13b03e48f  linux-modules-nvidia-580-open-raye_7.3.8+raye1+nv580.196.07_amd64.deb
+80a1b72c02952a0bb0068ef52b64393c9aabc671cecdce834ee31762574e7c9e  linux-modules-nvidia-580-open-raye_7.3.8+raye1+nv580.196.11+raye2_amd64.deb
 a6b576d8d038133272a7ba3fc7f696b6f3233f603a07d9213ba43dc434a998ee  linux-modules-nvidia-580-open-raye_7.3.8+raye1+nv580.196.11_amd64.deb
 af221ef47ea61748289401092c5cd1fce495acd32656fa99ca2d6ca62326e4f9  linux-modules-nvidia-580-raye_7.0.0-44.44+raye5+nv580.196.07_amd64.deb
 a9b3485c514f32986eb2fa8caa43d1826f60e8cffdfc0709fb82afd8cc88ed69  linux-modules-nvidia-580-raye_7.0.0-44.44+raye5+nv580.196.11_amd64.deb
@@ -211,21 +217,25 @@ df9bc9b9c768e87cb00be8770d0e3485a3ad6b3452182381a48b303d986bf2c9  linux-modules-
 c443b27582c31bfea335944483da534796cdec4114ece1e612933257d047d3b7  linux-modules-nvidia-595-open-7.0.14-44r5-raye_595.112.13-0ubuntu0.26.04.1+raye1_amd64.deb
 e5b6e731916c29734026d5a014b819766f5e1ed8a66a7fb1a049b0acd55eb5f8  linux-modules-nvidia-595-open-7.3.8-r1-raye_595.112.07-0ubuntu0.26.04.1+raye1_amd64.deb
 cd8bb602d1b097a6b0d87a0f047e70cec7a318f4b7c995b3e58692424c2e87a1  linux-modules-nvidia-595-open-7.3.8-r1-raye_595.112.13-0ubuntu0.26.04.1+raye1_amd64.deb
+8c27cd2f40cf2b5bde5f89ea8a6d3d914e082b2669d9230311be2db7e2413808  linux-modules-nvidia-595-open-7.3.8-r1-raye_595.112.13-0ubuntu0.26.04.1+raye2_amd64.deb
 66090efed580539f26cc29a67577bca013cbf03f878f965fd677d53ac58bc1a7  linux-modules-nvidia-595-open-7.3.8-r1v3-raye_595.112.07-0ubuntu0.26.04.1+raye1_amd64.deb
 a9cd92087a125b96930baa26e78ba2a24f4842dfd4db443980bca5e87b4de078  linux-modules-nvidia-595-open-7.3.8-r1v3-raye_595.112.13-0ubuntu0.26.04.1+raye1_amd64.deb
 3244be2fc2346f935db521edc86956e399cc9c49d435c05a7c65cee6e369ca32  linux-modules-nvidia-595-open-raye_7.0.0-44.44+raye5+nv595.112.07_amd64.deb
 04920d0801cccc2566a4af9d9b15b2327cc895b9a385c6ea792cffc2ce6d1181  linux-modules-nvidia-595-open-raye_7.0.0-44.44+raye5+nv595.112.13_amd64.deb
 0707eef9dafedad7398fdf57b04e98a965a5e1108af7132347714f8f37f97a32  linux-modules-nvidia-595-open-raye_7.3.8+raye1+nv595.112.07_amd64.deb
+4f2da13d795ed9c69eb5b6236c6483cd3b83601b18869c3f127c47d4abdfda7d  linux-modules-nvidia-595-open-raye_7.3.8+raye1+nv595.112.13+raye2_amd64.deb
 b3bccd5e2c826a7173e5480e81e1a753c430e48fbd097dfb6ac6782ebeeb21ca  linux-modules-nvidia-595-open-raye_7.3.8+raye1+nv595.112.13_amd64.deb
 76c5c082a2e72dd4778d2a782a7cdfcc6a1108d8fbce002a0b7cc115fcc79ea4  linux-modules-nvidia-620-open-7.0.14-44r5-raye_620.73.04-0ubuntu0.26.04.1+raye1_amd64.deb
 5544de2b23088931dc9857ed36e413d7aceb5ac33e50849a28d59bfbd107940a  linux-modules-nvidia-620-open-7.0.14-44r5-raye_620.85.02-0ubuntu0.26.04.1+raye1_amd64.deb
 59e0d582417cb0b7595910240dfa648c21e3172d4b20d7d4f957f04e1d099edc  linux-modules-nvidia-620-open-7.3.8-r1-raye_620.73.04-0ubuntu0.26.04.1+raye1_amd64.deb
 faa1156fe095fb7620a65189061cd902975b05e21cad08cecd0a598ed650e9f3  linux-modules-nvidia-620-open-7.3.8-r1-raye_620.85.02-0ubuntu0.26.04.1+raye1_amd64.deb
+391bb7d6ff49d5b8604a6e02e57018bf9794497305495c7598f52618ffc75b0d  linux-modules-nvidia-620-open-7.3.8-r1-raye_620.85.02-0ubuntu0.26.04.1+raye2_amd64.deb
 6ebf81094b4ce9ed18a16f8bf23ccae80072cf1adaeb13d0e28751c2c41bbb53  linux-modules-nvidia-620-open-7.3.8-r1v3-raye_620.73.04-0ubuntu0.26.04.1+raye1_amd64.deb
 6ced5c03d794b6cfe0d4925af619457371fc5f4e5dc63fb2dbe53a09702f70d3  linux-modules-nvidia-620-open-7.3.8-r1v3-raye_620.85.02-0ubuntu0.26.04.1+raye1_amd64.deb
 3d89016a3e6b5c9197200fde7e406d7a0827b1c1b2e623b45d361313f45034f8  linux-modules-nvidia-620-open-raye_7.0.0-44.44+raye5+nv620.73.04_amd64.deb
 9e4dc2eea444aa74c80eff8ba49d230ca149ae4a24fa6dacc10a3629de86326d  linux-modules-nvidia-620-open-raye_7.0.0-44.44+raye5+nv620.85.02_amd64.deb
 af40f1d97ba6ba70055498d5406fd8e595fbfad9eae9696a7697fef00940e2b9  linux-modules-nvidia-620-open-raye_7.3.8+raye1+nv620.73.04_amd64.deb
+44b40ef49729cd4476d9b5b1b662ef7e98d130c3685c65ca9e01d6ce0cc43109  linux-modules-nvidia-620-open-raye_7.3.8+raye1+nv620.85.02+raye2_amd64.deb
 c8482e5a10516ff1ef67c40a838a2239000599182fa598bb128b790170a1227c  linux-modules-nvidia-620-open-raye_7.3.8+raye1+nv620.85.02_amd64.deb
 27170b27df97899969a4c1ef3e3c0492da5900ce16590b54998aef2777ae5d3e  linux-raye_7.0.0-44.44+raye5_amd64.deb
 475675573c2462fa8b20bfd6932979a82c37da26dd06b91afce4f0e0c571a525  linux-raye_7.3.8+raye1_amd64.deb
@@ -332,6 +342,7 @@ bc1e10cfe36523becc0599a30b750a00242bdb7c2bef02af2b12162c07f2b1d2  plymouth-theme
 84d50e33be978d0a61c6ae21e71311dbbfd3c61fd333c52173cba2bccf175e3f  plymouth-theme-raye_1.1.1.dev5_all.deb
 d4f0026e2a7357947239bd205a4b5827ddf8d50a9a64cf9b23e816231c09eef6  plymouth-theme-raye_1.1.1_all.deb
 0804693d3a9c63bb5b1765a4068ff920889b9072b05840b391a65066cddae1d7  plymouth-theme-raye_1.1.3_all.deb
+e79160c1f032df4c1eb872ee3bf113ace94d3b151601f6483694ad04c6dd5e4b  plymouth-theme-raye_1.1.4_all.deb
 b5818b80d8c0665a1a6d6125c9457d6c18e055e0372a3809208c774e7f450e16  powerdevil-data_6.6.7-0ubuntu0.1+raye1_all.deb
 3fda2a0d06371c7fe6a829451c8e739a423a9b80f75a0d2f7184330046414c84  powerdevil-data_6.6.7-0ubuntu0.1+raye2_all.deb
 bce5172ee99cefbbe2f6c238a9725a6eba044090cfc02fa3baefb29988b84343  powerdevil-dev_6.6.7-0ubuntu0.1+raye1_amd64.deb
@@ -363,6 +374,7 @@ d5a2d386a14aab9ff36dde2bbce9e7998714e8e87b109a0db0ba63226c79b0a4  qml6-module-or
 f1cbcfb74525c72148e1ff7913f803ecf21faccf650610ccceaa3ec87dcb8750  qml6-module-org-raye-setup_4.0.2.dev1_amd64.deb
 db423a96bc4e7e7ecb1892483cce74fb7faae0cf7b6d9d0a6c2e9fafc3306371  qml6-module-org-raye-setup_4.0.2_amd64.deb
 bdecedfe015195beb0d2e518850cb68225f7b28bb81fedb6d753889eff743c70  qml6-module-org-raye-setup_4.0.3_amd64.deb
+d2c8ef20a48982190ff43875d458afdb936cd02708720c5fa429b5a7d3f2ea18  qml6-module-org-raye-setup_4.0.5_amd64.deb
 d243011f0bebbadc4b65150ad6dda9f52d41a1f1c8917a335a1f1e54fd689ffb  raye-account_1.0.2_amd64.deb
 49c95fcca90dda0b7ba1c43f8120969dc68001670f1948390dddc9ebad86c029  raye-account_1.0.3_amd64.deb
 11b212b389d216845c7a5b860100ba62b4a3b7d5da4449cac051ca4b55aaf7bf  raye-account_1.1.0.dev1.dsc
@@ -605,6 +617,7 @@ fd4937e8e047a1225637f0dc90c805be96065f78a35d987eac4dd5a3f1811525  raye-cursor-th
 056aa5d45f086cfa8a62305ccb14008348c43ac77bf8b35ef25bb06c178bb20d  raye-cursor-theme_1.1.1.dev5_all.deb
 a4ddd0ac2e1236fae8e07eaf44a63a303e3089dbe123ba2024ec369978e328b5  raye-cursor-theme_1.1.1_all.deb
 bd3868188e4e56de2076a11fe4ec0156b8d4b47821f65e517ac2a657383f6435  raye-cursor-theme_1.1.3_all.deb
+6d56e5e891dc4119564c2c6d0a50dc4b0a16a4bd629c4a137e2a1b44ea9dfcf8  raye-cursor-theme_1.1.4_all.deb
 2dc4943ae512f1f108e0f5172f7e6bfa64c4559eafe772c5a2c9f967db042965  raye-desktop_1.0.14_all.deb
 821bfc275b5f9fc95d33b94eb31e8d157f8bbda6a7085a0433d8bfc0273cae82  raye-desktop_1.0.15_all.deb
 40dba06c4928235342819a16433d9d39d84e824123c053f75a205fe974e4fc38  raye-desktop_1.0.17_all.deb
@@ -664,6 +677,8 @@ b20e1121d019feb0f2533209d5b7a79ffd677e69b80335700d03948ebac49b07  raye-desktop_1
 2fd3d98226e84b1b92a2540281a97a2a78f1a4dbb118692df79504bdf57b9ba4  raye-desktop_1.1.1.dev2_all.deb
 ed7e091e0de5d4f712b8f46d1666255ee1176cd4193c48d97e9763636edb9903  raye-desktop_1.1.1.dev4_all.deb
 8fd6b180b9e0d396d61e15f8031e341c1fc5dc472ce8f079d8d66ab4d87d8f94  raye-desktop_1.1.1_all.deb
+e92b3463eabdd2b88f7396bf8a535542773e9f1357d37e8f26221f107906d096  raye-desktops_1.0.4.dsc
+127e6b06ea10568be90ac6894f0f8cb79ed6f0b103dce4343ea5aab4b3a1dbca  raye-desktops_1.0.4.tar.xz
 88c13d350b03ed98bf1b1ce68c5725232ad659196fcaa3e93a1c3fbb8510e343  raye-dotnet-desktop_0.1.0.dsc
 4b08bc835151a282a79ab1cf74b77550a11c616a96e53d203e7c84941a12cb11  raye-dotnet-desktop_0.1.0.tar.xz
 f9817809ddffee0a728d41a6bb8d99e4018f6e93c3e3fa0fd28af81dded7dfab  raye-dotnet-desktop_0.1.0_all.deb
@@ -747,6 +762,7 @@ bf50bda70cfcb36e8522bdaf1c452ac929972a8834bed04396a2225dd1d0061f  raye-first-run
 f058c157bec80fe737a572ba83286938a847d83e8b4748b34aa0cba69a4a8c65  raye-first-run_4.0.2.dev1_amd64.deb
 101d8082e3e38b540e7459b72a79b775aacbcee8d933841bf1ab907c30d4488c  raye-first-run_4.0.2_amd64.deb
 243690725192c24ecb85bed514e7d5f61a6b35ca74a7e4230a45386a536193ca  raye-first-run_4.0.3_amd64.deb
+9a42e7f7e9d0a01a7aea52d7e8078e55d2e473f531c8ae2abbb9efc0b44b38df  raye-first-run_4.0.5_amd64.deb
 73ae38b869dcd3d320b5870821074c618f4013f36334e4d649e886256e73c22b  raye-gaming_1.0.14_all.deb
 83dc61b26086f61de29c018dd742872aa6a6934c33f7c1cd7178f03361e4b897  raye-gaming_1.0.15_all.deb
 05a6e5fd2e8bf5081c68c51f4161d291dc3fa92e80dae166ee058d4b2f40aded  raye-gaming_1.0.17_all.deb
@@ -806,6 +822,7 @@ d2ce45067238028f761f4dd607bc90cba3d026e019892b84409cbced08f6d028  raye-gaming_1.
 4fe9a5175869072a1697f62cfc918668e87fa4177e628723a7214fa4fc07bf6e  raye-gaming_1.1.1.dev2_all.deb
 1a16f3a4a97eeea70416d005c345fd9d95771e710bb4c9b4b32f94e349c0298b  raye-gaming_1.1.1.dev4_all.deb
 b8d406a8648bdf203ecfb34c3f8874d74e57f82b53bac3cd4c49244ede68a1f0  raye-gaming_1.1.1_all.deb
+b94fd3f6173322936fac9be9dcafa98ac472cf3b08fc3616a5bc47223ef58a79  raye-gnome_1.0.4_all.deb
 32f5699a0be231dd3106643ee7269d741dc8afe8f54a609633b7a5f97eee5c07  raye-graphics_1.0.2_amd64.deb
 8add9441db7139e1ac8011c0cd0266ee1010a25a23e0b22f94dff1fc31c0a647  raye-graphics_1.0.3_amd64.deb
 056ab7eb18ab56e4e796128ef47151e508b18abca29317318c7f2f1357c11a67  raye-graphics_1.0.4_amd64.deb
@@ -859,6 +876,7 @@ b79b227fcffa2b7d75acc877d31209c70196f8e46b4bf0d0898566c5c5749888  raye-hyprland_
 c066e24a76b9d921ae995e7c1d62f258ea1fae6e5ca5ae52e16b39854c117802  raye-hyprland_1.1.1.dev5_amd64.deb
 39e6e11ad6e49f21fb1422b1671a8e37834a69c1f58418ee9595aa8e23c109bb  raye-hyprland_1.1.1_amd64.deb
 4fd3e910217a52aabac9cebcc89824bc961bc2b9b818b3a19797814d96736708  raye-hyprland_1.1.3_amd64.deb
+4d4e3b798c8a89b30044f5c15575f5c26037400cc3678518bca182318b7af000  raye-hyprland_1.1.4_amd64.deb
 1101a0337d57644fa1ae4a34e9541045c75317dfe11e8a9a12e89fc82a497258  raye-icon-theme_1.0.11_all.deb
 7e721d48d07a8188ec85202c9d717ffb0470d81c09720318405044c3ca810399  raye-icon-theme_1.0.12_all.deb
 cf06851bd8214b2c2fd48c0f2278cdd24663b1be6abdb42d606287e8e47fd22f  raye-icon-theme_1.0.14_all.deb
@@ -902,6 +920,7 @@ dff5b3d2cf2063fab13b2e0697ede45d87bd41da836179bce72c0da5f1ee3465  raye-icon-them
 b85fef1473abe56e49b2ef43fc43143f24b8ff426e1789ada570dff12c2c7f85  raye-icon-theme_1.1.1.dev5_all.deb
 87f223d6793b5e7ac757dcad611b20c91a82b22fa6ebb4359f56d5d5d22544d3  raye-icon-theme_1.1.1_all.deb
 d9ca2c9d4a386cdc2b91bf37d1f6d1afeda7ef5809db68039110fe196fdc1cae  raye-icon-theme_1.1.3_all.deb
+9137be0656a719a91650600e7e1f9a8c2901f8b65d812802873d9f294aa3aa3e  raye-icon-theme_1.1.4_all.deb
 e369e8e83b4b39884f4431962ddf874a576a0c0531a9aedc60d6f87476ceaf5c  raye-kde-dolphin_25.12.3-0ubuntu1+raye7_amd64.deb
 d9f933a596672816fcf92344cd9598408b2045de4ed1ee592e569d2add2a3553  raye-kernel-v3-modules-broadcom-sta_7.3.8+raye1_amd64.deb
 9aaa134d80294b41fed2a83d3d6da1f6b2035d83f813e1b662ae53f0285e185f  raye-kernel-v3-modules-broadcom-wl_7.3.8+raye1_amd64.deb
@@ -1023,6 +1042,7 @@ c36344ce1a7d989f84184c7147f4405a11e235cb26d91243d9b33136e9e81289  raye-plasma-st
 58d0f7cea504a40a434aecbe9d23bc5207d367e615d793eabfb46eaf8ef64499  raye-plasma-standard_1.1.1.dev5_all.deb
 cc61264a43dc0bd8fbb366db43605222909ed71153032e5fbe90dfb89aa0386a  raye-plasma-standard_1.1.1_all.deb
 45f00e79703826d3c5eaaec58ee87548a829e69c1c8992639cc6ae39c88635e0  raye-plasma-standard_1.1.3_all.deb
+0aee225c2bd5b440e7211fbc09bbc378102a8a3d17e39913f57d094b5c8d3317  raye-plasma-standard_1.1.4_all.deb
 4d8fed701dcd6c79cef5490ea3f87d20220600f4f14886d70727a22387565e2a  raye-polkit-agent_1.0.11_amd64.deb
 47011020e972a65940c130e2b7a238db1038d1fb7a997c618306bcbcd1647341  raye-polkit-agent_1.0.12_amd64.deb
 c91bfb51db0f377e2e3aad77e1368fd410b1bc69a24cebe8bd4f594edfcce3fa  raye-polkit-agent_1.0.14_amd64.deb
@@ -1066,6 +1086,7 @@ f4aa9f4e5c127d5a88d09d89abdb09c2c5567313116eb38efd7b89b69d207bcb  raye-polkit-ag
 330732e7383d19c08cb2decdff72d5644ad7122758820a48af4568171b9b860b  raye-polkit-agent_1.1.1.dev5_amd64.deb
 1c2b4496fd820c185eb3d26be9b1701bb8df95310c33bc766445c06b553b6177  raye-polkit-agent_1.1.1_amd64.deb
 5dd2a8a50753f25c94e0f46143870ec7a27b119a42d50613db875133d4c38bed  raye-polkit-agent_1.1.3_amd64.deb
+4aa4425930749a26f486ca393658fd5d2d1dc9dda481f1c4c741e20bcb93130b  raye-polkit-agent_1.1.4_amd64.deb
 f662b41713f6eac7c1217f67dc147e3e0f77797d13080da6e0da0522c29ae08a  raye-proton-on-demand_1.1.0.1_all.deb
 0a1c3e716adaca3a381a1f0f1202ab6d3cc3491d3d972bc64faaf2c48218d2be  raye-proton-on-demand_1.1.0.dev10_all.deb
 b925967ddfeac3c86e3c3039354ca32749b26a441a703697da99250b692176c8  raye-proton-on-demand_1.1.0.dev11_all.deb
@@ -1276,6 +1297,9 @@ d0f725f0905c3ec7a4a398be68e2798d554a6648a9c292bff62a62fcec7f38c5  raye-settings_
 2cbc343fa6a659278e8fd40b4f9f029079d526af0c18e71a09ee18ccb3040122  raye-settings_2.1.3.dsc
 73aa99d414c19b479c1377346acd8458f95d62eb7626c2de767529beae92d374  raye-settings_2.1.3.tar.xz
 9d7044759fe638328ae3285bdd3b79ea9923ea0171dd922c74f10e968e5930e7  raye-settings_2.1.3_amd64.deb
+e39531fe4993ebd14633b55460970c21b5fc62751ac711319028faec174981d0  raye-settings_2.1.6.dsc
+1233193cd61d9a738a2af15f779cc8a2871c7dbf2ba9cd283d377248afaa65c2  raye-settings_2.1.6.tar.xz
+39665deca2dfa58dfe3628c3be45723992d88db56cdc10c08ddf99b2f07c86b7  raye-settings_2.1.6_amd64.deb
 86ecca9019559ac37de49d4e22406cc3da5eec6ff986f8e89dd7d32072414bf9  raye-shell_1.0.11_amd64.deb
 f9870c7335d942fb1721193ba406fcab813f051dcfce23d6f9c64dae64d55f60  raye-shell_1.0.12_amd64.deb
 3221599781d69691fcb3b80445dd639960685a3911266d0e386a574a101698c0  raye-shell_1.0.14_amd64.deb
@@ -1319,6 +1343,7 @@ f99de02d5c37db76c1a4173ba6210a36cd52ec333de626e1858697b86644c845  raye-shell_1.1
 75a6692f307f351cb2bd9a9fe6e162dee6710a74a025114fca9a7fe8655066d1  raye-shell_1.1.1.dev5_amd64.deb
 8d184a08bc80c57e65ecd9fff587f022ae89946af08d4f0cbe7a320f884c20b9  raye-shell_1.1.1_amd64.deb
 f5591a0e2efe1d6cd985b603ff8d495d4333feffd50537501c1503c12d39c744  raye-shell_1.1.3_amd64.deb
+fe38e30b3e7a2300252195c4f4f203e04dee98f773f69ac0600c9e69b0f59409  raye-shell_1.1.4_amd64.deb
 c6c35adbe38a37265101ddac89f8a782591a5f6c9abe88c2f63e2b5a0f4846b1  raye-sound-theme_1.0.11_all.deb
 e46c3be53069e781137895697b45de9ffe65474c2fddc1090a709e9068a80316  raye-sound-theme_1.0.12_all.deb
 06b49834f621adb48e820d30495d34f261bb5852734ad6c0ecc1b39413337d36  raye-sound-theme_1.0.14_all.deb
@@ -1362,6 +1387,7 @@ ff4fc288474783e677ac2a5badc21b6a07380a79f6deaebf8785a04998d29c3a  raye-sound-the
 e1bf1971226315538fdb8e1086aa7ab88f7da0992feff5db5a991e1ee7cf9178  raye-sound-theme_1.1.1.dev5_all.deb
 fc0e7e8625049b1c9a01e01c394551cdaec7d5a846e8a67e1c1bd64419891388  raye-sound-theme_1.1.1_all.deb
 2de5e40fd50b22050312db7a0eefb3b6ecc52d51efea09f330792877ad58d28e  raye-sound-theme_1.1.3_all.deb
+c56820fce65a7e3f94da10cdf93b551a59d5855ab15fbc2fe035af74c9f4d1f6  raye-sound-theme_1.1.4_all.deb
 cdf6443438d7c8dc5419b46e488ead34fe678ed84dbc47f6b658af45f400007a  raye-speed-test_1.0.dsc
 5440fa999a0853b3bc764f4712d46a84aaddfb7ec696e68c20caa6fda162697e  raye-speed-test_1.0.tar.xz
 dd442e2a736f8137525f3fa33bed324b1100a077d2ee3f062ebc7ed7651e3361  raye-speed-test_1.0_amd64.deb
@@ -1428,6 +1454,9 @@ c4eda213176ab3cd664aa5019b05c4ceb599492124437446b3ab5814636d0c50  raye-store_2.1
 d30e18256e52ef38f6a884ed627346e31cea0c23111e3745b1a561dc925d6fa1  raye-store_2.1.5.dsc
 d218c8f15937b4b146faba18f749a98b57079af3cca83a8e513486a7ad88f35d  raye-store_2.1.5.tar.xz
 f4197dd2c5cce36da2e3cc60045d97d6d0f60570de34476f2ba112b5514a5d4f  raye-store_2.1.5_amd64.deb
+c05d22ba11038f6d11fef98e88e74eee2a9d19d3e981a6a9fe3a82b9ab182438  raye-store_2.1.7.1.dsc
+690b91394def704a9dc85a3785f6ff30842242d8b91b483e7abe2592ed07067e  raye-store_2.1.7.1.tar.xz
+20e1f9c9a7f6b22cb704bd3b71caf427fb77ef15e8870249dd4e8a98b524a948  raye-store_2.1.7.1_amd64.deb
 3d4fc8d81fcc14e268214aee048ef0506045686bc6b051fe025c30db00768b91  raye-store_2.1.7.dsc
 e63abe7f78135ed70695743244ad635936215d0b1d61e55f167b431e984ea14b  raye-store_2.1.7.tar.xz
 66cc5e434c11020afce8e43b98b8defe29f26b3f54c59741b97dcf3bbfcc8592  raye-store_2.1.7_amd64.deb
@@ -1474,6 +1503,7 @@ c96fb4119a4f0c520e36d9de45f55da51cb579bc8a48076816e78f66a4d04894  raye-style_1.1
 e8a70ca768f1cdcf4a993c2fd5ba90d9df91c5ce4818f74a65569b6db473748e  raye-style_1.1.1.dev5_amd64.deb
 1ce834497a7bd20ef11bc6e5188d08d9eea13121d8e303bbdbdfec9f63d321dd  raye-style_1.1.1_amd64.deb
 e1bc7fa503e4db30a98265accfa1edd71e6722c185a1b61b80229ea2af485c33  raye-style_1.1.3_amd64.deb
+4e32ae0ea41f6c4d82ed0a878649e9c8851fcc8c9dd73756b9d3d962e9ef5e7a  raye-style_1.1.4_amd64.deb
 cdf92d083ac315390d9b0f0a99c522c489f20fd1e970acc5001edc85a8268727  raye-system_1.0.14_amd64.deb
 fbd3b15c6792251548c6529dae81a255cafe1413ac1f29df582159121453fbd2  raye-system_1.0.15_amd64.deb
 2ba2ea9a3a96c38c28bced170e9093a6cae9fb56a87b77bbb9d4032a394ba28c  raye-system_1.0.17_amd64.deb
@@ -1656,6 +1686,9 @@ da36cc6c9d6ddf46b4b92cecc4ec431e1bfb48e1522a2d75d25e1e9ce5211f15  raye-theme_1.1
 758bca9c30a8a9189945cb63aa7241e554b647cbd3563d011161c6aec77115a8  raye-theme_1.1.3.dsc
 9e1f495c799677c8bab2c49c5ac0d3216a2fb923c00a8f434aa65ef345033868  raye-theme_1.1.3.tar.xz
 cbace7fb5635b9990ca866a215069c23b064b8c36d0977fcd94e386f6eec4dc3  raye-theme_1.1.3_all.deb
+b93e8d6d7d603885fd236a629ca8826590c0cc0832a9cfa0dfa23f6d22c867ab  raye-theme_1.1.4.dsc
+c3506804f0c8b56167c75bee3ce71c0e076268be293070db5174d2c17048448e  raye-theme_1.1.4.tar.xz
+86fcf27ebb5954502211ada11d66b088508f809e9c232048379fa429fc463795  raye-theme_1.1.4_all.deb
 ffe072b8e62517dc9d0f74fe350e2e59d596e5c7fb39fd6bcc720576dbc2fad4  raye-update_3.0.0.alpha4.dsc
 ac313085658be99611345fb8155d25c7ac957073000a937ed78cfc04a5dc2520  raye-update_3.0.0.alpha4.tar.xz
 78203aafacd3e7c456d3c5c485ada4afb56682bf997a3b88ffab55f0722a2090  raye-update_3.0.0.alpha4_amd64.deb
@@ -1793,6 +1826,7 @@ d287543a2b5cbf35f35dfd089efe2bdc0d94e8a725b2ccd0cd26300c667db504  raye-windows-u
 fe1f1a83de5fa35528a9710de4d496b3a95114c4d848d49347589aec96b9838c  raye-windows-ui_2.1.3_amd64.deb
 af28af19fc632484506c8182896901d201c1f920dc16972890476cce97d5bc22  raye-windows-ui_2.1.4_amd64.deb
 c587cf294f93987957b7d997b1a5048bf35985a05ad99b5ed3e0d965e2068161  raye-windows-ui_2.1.5_amd64.deb
+d3728c5f2492a64e067d79b20c61dd2db4268f0898cd1d66534a9196144688e7  raye-windows-ui_2.1.7.1_amd64.deb
 ce33b4d7ce68c40ef4b6c2ff50def0b246bf0d025e458d2e589bccbcad3ae604  raye-windows-ui_2.1.7_amd64.deb
 9670b5c4ce0a184fdb37aeebdfb2465d67f536a2b9ae264eafc98f019297d12c  raye-wine-compat_11.22-1.raye10_all.deb
 64b5e939228f492babc9d1b47c1c6724689684c25348df8cfcea52a3f2bb35f2  raye-wine-compat_11.22-1.raye2_all.deb
@@ -1883,6 +1917,7 @@ bb7428a3f63f468997939ed2eaaff29c10dff678a9fb316432275f0a0cb2a15a  sddm-theme-ray
 9ea8a50ee9d31329a4d0baa6fe98358895e8411abaeb351a38ccd58f9a65700f  sddm-theme-raye_1.1.1.dev5_all.deb
 06d03980f9e5a749fa5b419e71a3ff552d842d1890f88ff0e4a549653f781b40  sddm-theme-raye_1.1.1_all.deb
 71278b5ad146a17dd158d095986705a5209904d6b21815fb0e9a9b2a37af8d93  sddm-theme-raye_1.1.3_all.deb
+69e26e4860e2d785a813f854d288e26b7e9c94af185fd1758c63d0cd5a934376  sddm-theme-raye_1.1.4_all.deb
 4648ac46844b042c8c4c09f88d2159288ac29269a29eb016423b2509772a91f8  xdg-desktop-portal-raye_1.0.2_amd64.deb
 37d0a82ec373e277f9c11bbcbaa3fc3e8e0d99414e138b90b6cf22340410451e  xdg-desktop-portal-raye_1.0.3_amd64.deb
 188adfde2427e3379a0b260434257db44e6d9a363cb38860987a5be5d9dfacc5  xdg-desktop-portal-raye_1.0.4_amd64.deb
